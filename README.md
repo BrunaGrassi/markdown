@@ -90,13 +90,11 @@ texto = input("Digite uma palavra: ")
 
 ```mermaid
 graph TD
-A[Início] --> B[Fim] --> C{Objetivo}
+A[Início] --> B[Fim]
+B[Fim] --> C{Objetivo}
+B[FIM] --> D{Objetivo 2}
 ```
 
-```mermaid
-graph DT
-A(Início) --> B((Fim))
-```
 
 [#1](https://github.com/BrunaGrassi/markdown/issues/1) link para issue
 
